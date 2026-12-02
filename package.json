@@ -1,0 +1,34 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "react by snigdha",
+  "keywords": [
+    "react",
+    "namaste-react",
+    "react-begining"
+  ],
+  "homepage": "https://github.com/Snigdha-Kathula/REACT#readme",
+  "bugs": {
+    "url": "https://github.com/Snigdha-Kathula/REACT/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Snigdha-Kathula/REACT.git"
+  },
+  "license": "ISC",
+  "author": "Snigdha",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}

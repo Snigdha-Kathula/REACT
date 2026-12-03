@@ -1,3 +1,6 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+
 // const heading = React.createElement("h1", {id: "main-heading", xyz: "abc"}, "Hello World from, React!");
 // console.log(heading); // object representation of the React element
 // const root = ReactDOM.createRoot(document.getElementById("root"));
@@ -51,8 +54,7 @@
     </div>
 </div> */
 
-import React from "react";
-import ReactDOM from "react-dom/client";
+
 
 const parent = React.createElement(
     "div", {id: "parent"}, 

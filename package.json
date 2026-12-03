@@ -19,8 +19,8 @@
   "author": "Snigdha",
   "type": "commonjs",
   "scripts": {
-    "start": "parcel Episode4/index.html",
-    "build": "parcel build Episode4/index.html",
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
     "test": "jest"
   },
   "devDependencies": {
